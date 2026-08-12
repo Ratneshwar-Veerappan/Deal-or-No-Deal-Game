@@ -1,2 +1,1 @@
-# Deal-or-No-Deal-Game
-A Deal or No Deal game with a banker algorithm built using Python and Tkinter.
+* **Deal-or-No-Deal-Tkinter** — Interactive desktop recreation of Deal or No Deal with a custom banker offer algorithm built using Tkinter. [Repository](https://github.com/ratneshwar777/Deal-or-No-Deal-Game)
